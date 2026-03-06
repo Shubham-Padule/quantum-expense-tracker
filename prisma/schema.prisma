@@ -1,0 +1,26 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+ url      = env("DATABASE_URL")
+}
+
+model Expense {
+  id          String   @id @default(cuid())
+  userId      String
+  amount      Float
+  category    String
+  description String
+  createdAt   DateTime @default(now())
+
+  @@index([userId])
+}
+
+model UserConfig {
+  id            String   @id @default(cuid())
+  userId        String   @unique
+  monthlyIncome Float    @default(17820)
+  updatedAt     DateTime @updatedAt
+}

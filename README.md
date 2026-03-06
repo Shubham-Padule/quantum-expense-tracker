@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌌 Nexus AI - Futuristic Expense Engine
 
-## Getting Started
+**Nexus AI** is a high-performance, AI-driven financial tracking dashboard built with **Next.js 15**, **Prisma**, and **Google Gemini AI**. Designed with a futuristic terminal aesthetic, it helps users manage their "Quantum Flow" (finances) through natural language processing.
 
-First, run the development server:
+---
 
+## 🚀 Core Features
+
+- **Neural Input Engine**: Record expenses by simply typing in natural language (e.g., "Dinner with family at Dharashiv ₹2500").
+- **Intelligent Analytics**: Real-time visualization of spending behavior using futuristic neon-themed charts.
+- **Operational Capital Tracking**: Dynamic management of monthly liquidity based on a ₹17,820 salary baseline.
+- **Postgres Integration**: Robust data persistence and "System Purge" (delete) capabilities using Prisma ORM.
+- **Futuristic UI/UX**: Glassmorphism, neon accents, and smooth animations powered by Framer Motion.
+
+## 🛠️ Tech Stack
+
+- **Frontend**: Next.js 15 (App Router), Tailwind CSS, Framer Motion, Lucide React.
+- **Backend**: Next.js Server Actions, Prisma ORM.
+- **AI Engine**: Google Gemini 1.5 Flash (Processing Semantic Financial Data).
+- **Database**: PostgreSQL (Hosted on Vercel/Neon/Local).
+- **Authentication**: Clerk (Secure User Management).
+
+## 🏁 Getting Started
+
+### 1. Clone the repository
 ```bash
+git clone [https://github.com/YOUR_USERNAME/nexus-ai-v3.git](https://github.com/YOUR_USERNAME/nexus-ai-v3.git)
+cd nexus-ai-v3
+
+
+npm install
+
+
+DATABASE_URL="your_postgresql_url"
+GEMINI_API_KEY="your_google_ai_studio_key"
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY="your_clerk_key"
+CLERK_SECRET_KEY="your_clerk_secret"
+
+
+npx prisma generate
+npx prisma db push
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
